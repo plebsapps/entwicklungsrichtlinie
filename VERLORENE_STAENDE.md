@@ -4,3 +4,5 @@ Die Volltexte der Versionen 3.0 bis 3.3 sind nicht erhalten. Ihre Änderungen si
 
 **Version 3.0** vereinfachte Version 2 sprachlich und ersetzte das zweidimensionale Marker-System (MUSS, SOLL, KANN plus Prüfvermerk) durch genau eine handlungsleitende Kennzeichnung je Regel: PFLICHT, STOPP oder EMPFEHLUNG. Prüfvermerke stehen seither gesammelt in Anhang 3. Version 2 restrukturierte die flache Regelliste der Version 1 in die Teile A, B und C mit referenzierbaren Regelnummern.
 
+**Version 3.1** arbeitete die Anmerkungen aus dem Review der Ebook-Fassung ein: Rolle der KI im Zweck geschärft, „Scope" durch „Umfang" ersetzt (AS in AU umbenannt), Gedankenstriche entfernt, Freigabe durch Auftraggeber oder Product Owner konkretisiert (VK02), Architekturbeispiele um MVC, MVP, MVVM ergänzt (AD02), neue Regel zur Normalisierung (DB07), Begriffe kurz erklärt (flaky Tests, OWASP, SBOM, Canary, Blue-Green, Rolling, Imperativ), Begründung für Feature-Flag-Ablaufdaten (BB03), Plattformteam definiert (Teil B).
+
