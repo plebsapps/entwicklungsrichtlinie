@@ -6,3 +6,5 @@ Die Volltexte der Versionen 3.0 bis 3.3 sind nicht erhalten. Ihre Änderungen si
 
 **Version 3.1** arbeitete die Anmerkungen aus dem Review der Ebook-Fassung ein: Rolle der KI im Zweck geschärft, „Scope" durch „Umfang" ersetzt (AS in AU umbenannt), Gedankenstriche entfernt, Freigabe durch Auftraggeber oder Product Owner konkretisiert (VK02), Architekturbeispiele um MVC, MVP, MVVM ergänzt (AD02), neue Regel zur Normalisierung (DB07), Begriffe kurz erklärt (flaky Tests, OWASP, SBOM, Canary, Blue-Green, Rolling, Imperativ), Begründung für Feature-Flag-Ablaufdaten (BB03), Plattformteam definiert (Teil B).
 
+**Version 3.2** ergänzt den Abschnitt „Pflege dieses Dokuments" im Vorspann (eine verbindliche Quelle im Repository, Änderungen nur per Merge Request mit Review, Versionierung mit Historie, keine Wiedervergabe von Regelnummern, jährliche Überprüfung) sowie die neue Regel DO04: Jedes Repository hat eine gepflegte README.md mit definiertem Mindestinhalt.
+
