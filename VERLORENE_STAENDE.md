@@ -8,3 +8,5 @@ Die Volltexte der Versionen 3.0 bis 3.3 sind nicht erhalten. Ihre Änderungen si
 
 **Version 3.2** ergänzt den Abschnitt „Pflege dieses Dokuments" im Vorspann (eine verbindliche Quelle im Repository, Änderungen nur per Merge Request mit Review, Versionierung mit Historie, keine Wiedervergabe von Regelnummern, jährliche Überprüfung) sowie die neue Regel DO04: Jedes Repository hat eine gepflegte README.md mit definiertem Mindestinhalt.
 
+**Version 3.3** ergänzt den Auftrags-Workflow für KI-Agenten (KI11: Auftrag, Plan, menschliche Freigabe, Umsetzung, Merge oder Rollback), die Pflege der Quelltext-Dokumentation (DO05: Doku nie im Widerspruch zum Verhalten, README immer mitziehen, DO02 verschärft) sowie Kurzerklärungen für ADR (DO01), Idempotenz (RO03), Charakterisierungstest (TQ03), Lockfile (SE06) und SAST (PL04).
+
