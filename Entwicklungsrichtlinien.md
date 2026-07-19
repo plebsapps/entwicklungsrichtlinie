@@ -23,6 +23,14 @@ Jede Regel trägt genau eine Kennzeichnung. Sie sagt dir, was du tun musst:
 
 Wie eine Regel geprüft wird (automatisch durch die Pipeline, erzwungen durch die Plattform oder durch Menschen im Review), steht nicht mehr an jeder Regel, sondern gesammelt in Anhang 3. Für dich als Autor gilt: Rechne bei jeder Regel mit menschlichem Review.
 
+## Pflege dieses Dokuments
+
+- Dieses Dokument ist die einzige verbindliche Quelle und liegt versioniert im Repository. Kopien in Wikis, Chats oder Präsentationen sind Zitate, keine Quellen.
+- Änderungen erfolgen nur per Merge Request mit Review.
+- Das Dokument trägt eine Versionsnummer nach semantischer Versionierung; jede Änderung wird in Anhang 4 dokumentiert.
+- Regelnummern werden nie wiedervergeben.
+- Mindestens einmal im Jahr wird das Dokument planmäßig überprüft.
+
 # Teil A: Änderungsbriefing
 
 ## 1 Grundsätze (GR)
@@ -206,7 +214,7 @@ Eine Änderung ist erst fertig, wenn jede Position bestätigt ist. Die Checklist
 ```
 typ(bereich): kurze Beschreibung im Imperativ
 
-Verhalten: erhaltend | ändernd (Freigabe: Ticket 4711)
+Verhalten: erhaltend | ändernd (Freigabe: Ticket <Nummer>)
 Umfang: eingehalten | Abweichung, begründet im MR
 KI: keine | assistiert | agentisch (Review: Name)
 ```
@@ -241,18 +249,16 @@ Diese Übersicht dient dem Plattformteam und den Reviewern. Für Autoren und KI-
 
 # Anhang 4: Herkunft und Änderungen
 
-**Version 3.4** erklärt semantische Versionierung und nachvollziehbare Releases (GV08) sowie die CODEOWNERS-Datei samt Abgrenzung Code Owner gegenüber Product Owner (GV06) und formuliert AU02 direkter („Für die KI gilt").
+**Version 3.4:** erklärt semantische Versionierung und nachvollziehbare Releases (GV08) sowie die CODEOWNERS-Datei samt Abgrenzung Code Owner gegenüber Product Owner (GV06) und formuliert AU02 direkter („Für die KI gilt"). Dieser Stand umfasst die Teile A, B und C mit den Regelgruppen GR, AU, VK, CQ, AD, RO, DB, TQ, SE, DO, GV, BB, KI und PL sowie die Anhänge 1 bis 4; er ist die in diesem Buch abgedruckte Fassung.
 
-**Version 3.3** ergänzt den Auftrags-Workflow für KI-Agenten (KI11: Auftrag, Plan, menschliche Freigabe, Umsetzung, Merge oder Rollback), die Pflege der Quelltext-Dokumentation (DO05: Doku nie im Widerspruch zum Verhalten, README immer mitziehen, DO02 verschärft) sowie Kurzerklärungen für ADR (DO01), Idempotenz (RO03), Charakterisierungstest (TQ03), Lockfile (SE06) und SAST (PL04).
+**Version 3.3:** ergänzt den Auftrags-Workflow für KI-Agenten (KI11: Auftrag, Plan, menschliche Freigabe, Umsetzung, Merge oder Rollback), die Pflege der Quelltext-Dokumentation (DO05: Doku nie im Widerspruch zum Verhalten, README immer mitziehen, DO02 verschärft) sowie Kurzerklärungen für ADR (DO01), Idempotenz (RO03), Charakterisierungstest (TQ03), Lockfile (SE06) und SAST (PL04).
 
-**Version 3.2** ergänzt den Abschnitt „Pflege dieses Dokuments" im Vorspann (eine verbindliche Quelle im Repository, Änderungen nur per Merge Request mit Review, Versionierung mit Historie, keine Wiedervergabe von Regelnummern, jährliche Überprüfung) sowie die neue Regel DO04: Jedes Repository hat eine gepflegte README.md mit definiertem Mindestinhalt.
+**Version 3.2:** ergänzt den Abschnitt „Pflege dieses Dokuments" im Vorspann (eine verbindliche Quelle im Repository, Änderungen nur per Merge Request mit Review, Versionierung mit Historie, keine Wiedervergabe von Regelnummern, jährliche Überprüfung) sowie die neue Regel DO04: Jedes Repository hat eine gepflegte README.md mit definiertem Mindestinhalt.
 
-**Version 3.1** arbeitete die Anmerkungen aus dem Review der Ebook-Fassung ein: Rolle der KI im Zweck geschärft, „Scope" durch „Umfang" ersetzt (AS in AU umbenannt), Gedankenstriche entfernt, Freigabe durch Auftraggeber oder Product Owner konkretisiert (VK02), Architekturbeispiele um MVC, MVP, MVVM ergänzt (AD02), neue Regel zur Normalisierung (DB07), Begriffe kurz erklärt (flaky Tests, OWASP, SBOM, Canary, Blue-Green, Rolling, Imperativ), Begründung für Feature-Flag-Ablaufdaten (BB03), Plattformteam definiert (Teil B).
+**Version 3.1:** arbeitete die Anmerkungen aus dem Review der Ebook-Fassung ein: Rolle der KI im Zweck geschärft, „Scope" durch „Umfang" ersetzt (AS in AU umbenannt), Gedankenstriche entfernt, Freigabe durch Auftraggeber oder Product Owner konkretisiert (VK02), Architekturbeispiele um MVC, MVP, MVVM ergänzt (AD02), neue Regel zur Normalisierung (DB07), Begriffe kurz erklärt (flaky Tests, OWASP, SBOM, Canary, Blue-Green, Rolling, Imperativ), Begründung für Feature-Flag-Ablaufdaten (BB03), Plattformteam definiert (Teil B).
 
-**Version 3.0** vereinfachte Version 2 sprachlich und ersetzte das zweidimensionale Marker-System (MUSS, SOLL, KANN plus Prüfvermerk) durch genau eine handlungsleitende Kennzeichnung je Regel: PFLICHT, STOPP oder EMPFEHLUNG. Prüfvermerke stehen seither gesammelt in Anhang 3. Version 2 restrukturierte die flache Regelliste der Version 1 in die Teile A, B und C mit referenzierbaren Regelnummern.
-mit Freigabe.
-- **Technische Umsetzung:** Kurzbeschreibung, Entscheidungen, ADR-Verweise.
-- **Tests und Nachweise:** Testarten, reale Ausgaben angehängt.
-- **Risiken und Auswirkungen:** inklusive Rollback und Smoke Test.
-- **Offene Punkte und Vorschlagsliste.**
-- **KI-Anteil und Reviewer.**
+**Version 3.0:** vereinfachte Version 2 sprachlich und ersetzte das zweidimensionale Marker-System (MUSS, SOLL, KANN plus Prüfvermerk) durch genau eine handlungsleitende Kennzeichnung je Regel: PFLICHT, STOPP oder EMPFEHLUNG. Prüfvermerke stehen seither gesammelt in Anhang 3. Version 2 restrukturierte die flache Regelliste der Version 1 in die Teile A, B und C mit referenzierbaren Regelnummern.
+
+Die Volltexte der Versionen vor 3.4 sind nicht vollständig erhalten; ihre Änderungen sind in den Einträgen dieser Historie je Version beschrieben.
+
+Jede künftige Änderung dieses Dokuments wird hier als eigener Eintrag dokumentiert: Versionsnummer (semantische Versionierung, siehe „Pflege dieses Dokuments"), Datum, betroffene Regeln und Anlass der Änderung. Regelnummern werden nie wiedervergeben; entfällt eine Regel, bleibt ihre Nummer für immer gesperrt.
